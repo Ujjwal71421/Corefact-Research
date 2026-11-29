@@ -1,576 +1,80 @@
-/* ==========================================================
-   COREFACT GT
-   MAIN JAVASCRIPT
-========================================================== */
+(() => {
+  const header = document.getElementById("siteHeader");
+  const menuToggle = document.getElementById("menuToggle");
+  const primaryNav = document.getElementById("primaryNav");
+  const year = document.getElementById("currentYear");
 
+  // Automatically update copyright year
+  if (year) year.textContent = new Date().getFullYear();
 
-/* ==========================================================
-   PAGE LOADER
-========================================================== */
-
-window.addEventListener("load", () => {
-
-    const loader =
-        document.getElementById("pageLoader");
-
-    setTimeout(() => {
-
-        loader.classList.add("hidden");
-
-        document.body.classList.add(
-            "page-loaded"
-        );
-
-    }, 500);
-
-});
-
-
-
-/* ==========================================================
-   HEADER SCROLL EFFECT
-========================================================== */
-
-const header =
-    document.getElementById("siteHeader");
-
-
-function updateHeader() {
-
-    if (window.scrollY > 40) {
-
-        header.classList.add("scrolled");
-
-    } else {
-
-        header.classList.remove("scrolled");
-
+  // Header shadow when scrolling
+  const updateHeader = () => {
+    if (header) {
+      header.classList.toggle("is-scrolled", window.scrollY > 12);
     }
+  };
 
-}
+  updateHeader();
+  window.addEventListener("scroll", updateHeader, { passive: true });
 
+  // Close mobile navigation
+  const closeMenu = () => {
+    if (!menuToggle || !primaryNav) return;
 
-window.addEventListener(
-    "scroll",
-    updateHeader,
-    {
-        passive: true
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open menu");
+    primaryNav.classList.remove("is-open");
+    document.body.classList.remove("menu-open");
+  };
+
+  // Mobile menu toggle
+  if (menuToggle && primaryNav) {
+    menuToggle.addEventListener("click", () => {
+      const isOpen =
+        menuToggle.getAttribute("aria-expanded") === "true";
+
+      menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Open menu" : "Close menu"
+      );
+
+      primaryNav.classList.toggle("is-open", !isOpen);
+      document.body.classList.toggle("menu-open", !isOpen);
+    });
+
+    // Close menu after clicking a navigation link
+    primaryNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    // Close menu with Escape key
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
+    });
+
+    // Close menu when returning to desktop width
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 760) closeMenu();
+    });
+  }
+
+  // Show text logo if image is unavailable
+  document.querySelectorAll(".brand").forEach((brand) => {
+    const logo = brand.querySelector(".brand-logo");
+    const fallback = brand.querySelector(".brand-fallback");
+
+    if (!logo || !fallback) return;
+
+    const showFallback = () => {
+      logo.style.display = "none";
+      fallback.style.display = "flex";
+    };
+
+    logo.addEventListener("error", showFallback);
+
+    if (logo.complete && logo.naturalWidth === 0) {
+      showFallback();
     }
-);
-
-
-updateHeader();
-
-
-
-/* ==========================================================
-   MOBILE NAVIGATION
-========================================================== */
-
-const mobileMenuButton =
-    document.getElementById(
-        "mobileMenuButton"
-    );
-
-const mobileNavigation =
-    document.getElementById(
-        "mobileNavigation"
-    );
-
-
-function toggleMobileMenu() {
-
-    const isOpen =
-        mobileNavigation.classList.contains(
-            "active"
-        );
-
-
-    if (isOpen) {
-
-        mobileNavigation.classList.remove(
-            "active"
-        );
-
-        mobileMenuButton.classList.remove(
-            "active"
-        );
-
-        mobileMenuButton.setAttribute(
-            "aria-expanded",
-            "false"
-        );
-
-        document.body.classList.remove(
-            "menu-open"
-        );
-
-    } else {
-
-        mobileNavigation.classList.add(
-            "active"
-        );
-
-        mobileMenuButton.classList.add(
-            "active"
-        );
-
-        mobileMenuButton.setAttribute(
-            "aria-expanded",
-            "true"
-        );
-
-        document.body.classList.add(
-            "menu-open"
-        );
-
-    }
-
-}
-
-
-mobileMenuButton.addEventListener(
-    "click",
-    toggleMobileMenu
-);
-
-
-
-/* ==========================================================
-   CLOSE MOBILE MENU AFTER CLICK
-========================================================== */
-
-const mobileLinks =
-    mobileNavigation.querySelectorAll(
-        "a"
-    );
-
-
-mobileLinks.forEach((link) => {
-
-    link.addEventListener(
-        "click",
-        () => {
-
-            mobileNavigation.classList.remove(
-                "active"
-            );
-
-            mobileMenuButton.classList.remove(
-                "active"
-            );
-
-            mobileMenuButton.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
-            document.body.classList.remove(
-                "menu-open"
-            );
-
-        }
-    );
-
-});
-
-
-
-/* ==========================================================
-   ESC KEY CLOSE MENU
-========================================================== */
-
-document.addEventListener(
-    "keydown",
-    (event) => {
-
-        if (
-            event.key === "Escape" &&
-            mobileNavigation.classList.contains(
-                "active"
-            )
-        ) {
-
-            mobileNavigation.classList.remove(
-                "active"
-            );
-
-            mobileMenuButton.classList.remove(
-                "active"
-            );
-
-            mobileMenuButton.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
-            document.body.classList.remove(
-                "menu-open"
-            );
-
-        }
-
-    }
-);
-
-
-
-/* ==========================================================
-   SCROLL REVEAL
-========================================================== */
-
-const revealElements =
-    document.querySelectorAll(
-        ".reveal"
-    );
-
-
-const revealObserver =
-    new IntersectionObserver(
-        (entries) => {
-
-            entries.forEach(
-                (entry) => {
-
-                    if (
-                        entry.isIntersecting
-                    ) {
-
-                        entry.target.classList.add(
-                            "visible"
-                        );
-
-                        revealObserver.unobserve(
-                            entry.target
-                        );
-
-                    }
-
-                }
-            );
-
-        },
-        {
-            threshold: 0.12
-        }
-    );
-
-
-revealElements.forEach(
-    (element) => {
-
-        revealObserver.observe(
-            element
-        );
-
-    }
-);
-
-
-
-/* ==========================================================
-   GENERAL SECTION REVEAL
-========================================================== */
-
-const animatedElements =
-    document.querySelectorAll(
-        ".solution-card, " +
-        ".framework-step, " +
-        ".industry-item, " +
-        ".insight-card, " +
-        ".insight-small, " +
-        ".about-content"
-    );
-
-
-const sectionObserver =
-    new IntersectionObserver(
-        (entries) => {
-
-            entries.forEach(
-                (entry) => {
-
-                    if (
-                        entry.isIntersecting
-                    ) {
-
-                        entry.target.style.opacity =
-                            "1";
-
-                        entry.target.style.transform =
-                            "translateY(0)";
-
-                        sectionObserver.unobserve(
-                            entry.target
-                        );
-
-                    }
-
-                }
-            );
-
-        },
-        {
-            threshold: 0.08
-        }
-    );
-
-
-animatedElements.forEach(
-    (element) => {
-
-        element.style.opacity =
-            "0";
-
-        element.style.transform =
-            "translateY(25px)";
-
-        element.style.transition =
-            "opacity 0.7s ease, " +
-            "transform 0.7s " +
-            "cubic-bezier(0.22, 1, 0.36, 1)";
-
-        sectionObserver.observe(
-            element
-        );
-
-    }
-);
-
-
-
-/* ==========================================================
-   INDUSTRY HOVER INTERACTION
-========================================================== */
-
-const industryItems =
-    document.querySelectorAll(
-        ".industry-item"
-    );
-
-
-industryItems.forEach(
-    (item) => {
-
-        item.addEventListener(
-            "mouseenter",
-            () => {
-
-                item
-                    .querySelector(
-                        ".industry-arrow"
-                    )
-                    ?.classList.add(
-                        "hovered"
-                    );
-
-            }
-        );
-
-
-        item.addEventListener(
-            "mouseleave",
-            () => {
-
-                item
-                    .querySelector(
-                        ".industry-arrow"
-                    )
-                    ?.classList.remove(
-                        "hovered"
-                    );
-
-            }
-        );
-
-    }
-);
-
-
-
-/* ==========================================================
-   SMOOTH ANCHOR SCROLLING
-========================================================== */
-
-document.querySelectorAll(
-    'a[href^="#"]'
-).forEach(
-    (link) => {
-
-        link.addEventListener(
-            "click",
-            function (event) {
-
-                const targetId =
-                    this.getAttribute(
-                        "href"
-                    );
-
-
-                if (
-                    !targetId ||
-                    targetId === "#"
-                ) {
-
-                    return;
-
-                }
-
-
-                const target =
-                    document.querySelector(
-                        targetId
-                    );
-
-
-                if (!target) {
-
-                    return;
-
-                }
-
-
-                event.preventDefault();
-
-
-                const headerOffset = 80;
-
-                const targetPosition =
-                    target.getBoundingClientRect()
-                        .top +
-                    window.scrollY -
-                    headerOffset;
-
-
-                window.scrollTo(
-                    {
-                        top:
-                            targetPosition,
-
-                        behavior:
-                            "smooth"
-                    }
-                );
-
-            }
-        );
-
-    }
-);
-
-
-
-/* ==========================================================
-   PARALLAX HERO VISUAL
-========================================================== */
-
-const heroVisual =
-    document.querySelector(
-        ".hero-visual"
-    );
-
-
-window.addEventListener(
-    "scroll",
-    () => {
-
-        if (!heroVisual) {
-
-            return;
-
-        }
-
-
-        if (
-            window.innerWidth < 851
-        ) {
-
-            return;
-
-        }
-
-
-        const scrollPosition =
-            window.scrollY;
-
-
-        if (
-            scrollPosition > window.innerHeight
-        ) {
-
-            return;
-
-        }
-
-
-        heroVisual.style.transform =
-            `translateY(${scrollPosition * 0.08}px)`;
-
-    },
-    {
-        passive: true
-    }
-);
-
-
-
-/* ==========================================================
-   FRAMEWORK STEP INTERACTION
-========================================================== */
-
-const frameworkSteps =
-    document.querySelectorAll(
-        ".framework-step"
-    );
-
-
-frameworkSteps.forEach(
-    (step) => {
-
-        step.addEventListener(
-            "mouseenter",
-            () => {
-
-                frameworkSteps.forEach(
-                    (otherStep) => {
-
-                        otherStep.classList.remove(
-                            "active"
-                        );
-
-                    }
-                );
-
-
-                step.classList.add(
-                    "active"
-                );
-
-            }
-        );
-
-    }
-);
-
-
-
-/* ==========================================================
-   CURRENT YEAR
-========================================================== */
-
-const currentYear =
-    new Date().getFullYear();
-
-
-const footerYear =
-    document.querySelector(
-        ".footer-bottom span"
-    );
-
-
-if (footerYear) {
-
-    footerYear.textContent =
-        `© ${currentYear} COREFACT GT. All rights reserved.`;
-
-}
+  });
+})();
