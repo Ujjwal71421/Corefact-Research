@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meet Our Team | COREFACT RESEARCH</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .team-page {
+      min-height: 100vh;
+      background: var(--navy);
+      color: white;
+      padding: 90px 0 110px;
+    }
+
+    .team-intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .team-intro h1 {
+      font: 500 clamp(42px, 6vw, 68px)/1.15 var(--serif);
+      margin: 15px 0;
+      color: white;
+    }
+
+    .team-intro h1 em { color: var(--gold-light); }
+
+    .team-intro p {
+      color: rgba(255,255,255,.65);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      max-width: 950px;
+      margin: auto;
+    }
+
+    .team-card {
+      padding: 38px 30px;
+      min-height: 180px;
+      background: var(--navy-soft);
+      border: 1px solid var(--light-line);
+      transition: .25s ease;
+    }
+
+    .team-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-5px);
+    }
+
+    .team-card.founder {
+      grid-column: 1 / -1;
+      border-color: var(--gold);
+      background: #20364a;
+    }
+
+    .team-card h2 {
+      color: #fff;
+      font: 500 27px var(--serif);
+      margin: 0 0 12px;
+    }
+
+    .team-card.founder h2 {
+      color: #F2CE83;
+      font-size: 36px;
+    }
+
+    .team-card p {
+      color: var(--gold-light);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .13em;
+      margin: 0;
+      line-height: 1.8;
+    }
+
+    .team-back {
+      display: block;
+      width: fit-content;
+      margin: 55px auto 0;
+      color: var(--gold-light);
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 7px;
+    }
+
+    @media(max-width:600px) {
+      .team-grid { grid-template-columns: 1fr; }
+      .team-card.founder { grid-column: auto; }
+      .team-page { padding: 65px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      COREFACT RESEARCH
+    </a>
+    <a class="text-link" href="index.html">Back to Home</a>
+  </div>
+</header>
+
+<main class="team-page">
+  <div class="container">
+
+    <div class="team-intro">
+      <p class="eyebrow light-eyebrow">THE PEOPLE BEHIND COREFACT</p>
+      <h1>Meet Our <em>Leadership Team</em></h1>
+      <p>Leadership, research expertise and a shared commitment to excellence.</p>
+    </div>
+
+    <div class="team-grid">
+
+      <article class="team-card founder">
+        <h2>Ujjwal Thakur</h2>
+        <p>FOUNDER &amp; CHIEF EXECUTIVE OFFICER</p>
+      </article>
+
+      <article class="team-card">
+        <h2>Shubham</h2>
+        <p>CHIEF OPERATING OFFICER</p>
+      </article>
+
+      <article class="team-card">
+        <h2>Naveen Singh</h2>
+        <p>VICE PRESIDENT</p>
+      </article>
+
+      <article class="team-card">
+        <h2>Prince Thakur</h2>
+        <p>DIRECTOR</p>
+      </article>
+
+      <article class="team-card">
+        <h2>Ayush Srivastav</h2>
+        <p>CHIEF RESEARCH OFFICER</p>
+      </article>
+
+    </div>
+
+    <a href="index.html" class="team-back">← Back to COREFACT RESEARCH</a>
+
+  </div>
+</main>
+
+</body>
+</html>
