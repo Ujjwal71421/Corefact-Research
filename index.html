@@ -1,1418 +1,341 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <meta
-        name="description"
-       content="Corefact Research – Global market research, primary research, data collection and strategic business insights."
-    >
-
-    <title>Corefact Research | Research. Intelligence. Direction.</title>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet"
-    >
-
-    <!-- Main CSS -->
-   <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="COREFACT RESEARCH delivers market research, customer intelligence, competitive analysis and strategic insights to support confident business decisions.">
+  <meta name="theme-color" content="#101d2b">
+  <title>COREFACT RESEARCH | Research. Intelligence. Direction.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- =====================================================
-         PAGE LOADER
-    ====================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="COREFACT RESEARCH home">
+        <img src="images/corefact-logo.png" alt="COREFACT RESEARCH" class="brand-logo">
+        <span class="brand-fallback"><strong>COREFACT</strong><small>RESEARCH</small></span>
+      </a>
 
-    <div class="page-loader" id="pageLoader">
-        <div class="loader-inner">
-            <span>COREFACT</span>
-        </div>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#solutions">Services</a>
+        <a href="#why-us">Why us</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#testimonials">Testimonials</a>
+        <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
+  </header>
 
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="Research and business intelligence visual"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow light-eyebrow"><span></span> MARKET INTELLIGENCE · RESEARCH · STRATEGY</p>
+          <h1>Turning market<br><em>complexity</em> into<br><span>clarity.</span></h1>
+          <p class="hero-description">We help organizations understand markets, customers and opportunities through thoughtful research, reliable data and strategic insight.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+            <a class="text-link text-link-light" href="#solutions">Explore our solutions <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-note">
+          <span class="note-line"></span>
+          <p>Research that brings<br>the bigger picture into focus.</p>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <div class="container hero-bottom-inner">
+          <span>Research</span><i></i><span>Data</span><i></i><span>Intelligence</span><i></i><span>Strategy</span><i></i><span>Action</span>
+        </div>
+      </div>
+    </section>
 
-    <!-- =====================================================
-         HEADER
-    ====================================================== -->
+    <section class="intro section-pad">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow">A CLEARER PERSPECTIVE</p>
+          <h2 class="display-title">Better decisions begin with <em>better questions.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>Businesses operate in environments that change constantly. Markets shift, customer expectations evolve and new opportunities emerge. Understanding what is happening—and why—takes more than surface-level information.</p>
+          <p>COREFACT RESEARCH brings together structured research, careful analysis and strategic thinking to uncover the evidence that matters and make it useful.</p>
+          <a class="text-link" href="#approach">Discover our approach <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
 
-    <header class="site-header" id="siteHeader">
-
-        <div class="container header-container">
-
-            <!-- Logo -->
-
-          <!-- Logo -->
-<a href="index.html" class="logo" aria-label="Corefact Research Home">
-    <img src="images/corefact-logo.png"
-         alt="Corefact Research"
-         class="logo-image">
-</a>
-
-
-            <!-- Desktop Navigation -->
-
-            <nav class="desktop-navigation" aria-label="Main Navigation">
-
-                <a href="#solutions">
-                    Solutions
-                </a>
-
-                <a href="#framework">
-                    Framework
-                </a>
-
-                <a href="#industries">
-                    Industries
-                </a>
-
-                <a href="#insights">
-                    Insights
-                </a>
-
-                <a href="#about">
-                    About
-                </a>
-
-                <a href="#contact">
-                    Contact
-                </a>
-
-            </nav>
-
-
-            <!-- Header CTA -->
-
-            <a href="#contact" class="header-cta">
-                Let's Talk
-                <span>↗</span>
-            </a>
-
-
-            <!-- Mobile Menu Button -->
-
-            <button
-                class="mobile-menu-button"
-                id="mobileMenuButton"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-            >
-
-                <span></span>
-                <span></span>
-                <span></span>
-
-            </button>
-
+    <section class="solutions section-pad section-dark" id="solutions">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow light-eyebrow">WHAT WE DO</p>
+            <h2 class="display-title light-title">Intelligence built around <em>your decisions.</em></h2>
+          </div>
+          <p class="section-lead">From understanding a market to interpreting customer needs, our research solutions connect evidence with the decisions your organization needs to make.</p>
         </div>
 
-    </header>
-
-
-    <!-- =====================================================
-         MOBILE NAVIGATION
-    ====================================================== -->
-
-    <div class="mobile-navigation" id="mobileNavigation">
-
-        <div class="mobile-navigation-inner">
-
-            <a href="#solutions">
-                Solutions
-            </a>
-
-            <a href="#framework">
-                Framework
-            </a>
-
-            <a href="#industries">
-                Industries
-            </a>
-
-            <a href="#insights">
-                Insights
-            </a>
-
-            <a href="#about">
-                About
-            </a>
-
-            <a href="#contact">
-                Contact
-            </a>
-
-            <a
-                href="#contact"
-                class="mobile-navigation-cta"
-            >
-                Start a Conversation ↗
-            </a>
-
+        <div class="solution-grid">
+          <article class="solution-card">
+            <span class="card-symbol">↗</span>
+            <h3>Market Research</h3>
+            <p>Understand market dynamics, category movements, competitive landscapes and emerging opportunities through structured primary and secondary research.</p>
+            <a href="#contact" aria-label="Discuss market research">Discuss this service <span>↗</span></a>
+          </article>
+          <article class="solution-card">
+            <span class="card-symbol">◌</span>
+            <h3>Customer Intelligence</h3>
+            <p>Explore what customers value, how they make decisions, what challenges they face and how their expectations are changing.</p>
+            <a href="#contact" aria-label="Discuss customer intelligence">Discuss this service <span>↗</span></a>
+          </article>
+          <article class="solution-card">
+            <span class="card-symbol">⌁</span>
+            <h3>Competitive Intelligence</h3>
+            <p>Build a sharper understanding of competitors, positioning, market movements and strategic whitespace.</p>
+            <a href="#contact" aria-label="Discuss competitive intelligence">Discuss this service <span>↗</span></a>
+          </article>
+          <article class="solution-card">
+            <span class="card-symbol">◇</span>
+            <h3>Data &amp; Analytics</h3>
+            <p>Transform fragmented information into structured evidence through analysis, segmentation, visualization and decision support.</p>
+            <a href="#contact" aria-label="Discuss data and analytics">Discuss this service <span>↗</span></a>
+          </article>
+          <article class="solution-card">
+            <span class="card-symbol">⌖</span>
+            <h3>Strategic Insights</h3>
+            <p>Translate research findings into practical implications, clear priorities and strategic actions teams can use.</p>
+            <a href="#contact" aria-label="Discuss strategic insights">Discuss this service <span>↗</span></a>
+          </article>
+          <article class="solution-card solution-card-featured">
+            <span class="card-symbol">＋</span>
+            <h3>Custom Research</h3>
+            <p>Have a complex question? We shape tailored research programs around the business challenge you need to solve.</p>
+            <a href="#contact" aria-label="Discuss a custom research project">Start a project <span>↗</span></a>
+          </article>
         </div>
+      </div>
+    </section>
 
+    <section class="approach section-pad" id="approach">
+      <div class="container">
+        <div class="section-heading approach-heading">
+          <div>
+            <p class="eyebrow">HOW WE WORK</p>
+            <h2 class="display-title">From information<br>to <em>direction.</em></h2>
+          </div>
+          <p class="section-lead">Our approach moves beyond data collection. We connect the right questions, credible evidence and thoughtful interpretation to help make the next step clearer.</p>
+        </div>
+        <div class="approach-layout">
+          <div class="approach-image">
+            <img src="images/corefact-research-collage.png" alt="Research, analysis and business intelligence">
+            <div class="image-caption">A considered view of the market.</div>
+          </div>
+          <div class="approach-steps">
+            <article class="approach-step">
+              <span class="step-mark">A</span>
+              <div><h3>Discover</h3><p>Define the business question, understand the context and identify the information required to create a meaningful answer.</p></div>
+            </article>
+            <article class="approach-step">
+              <span class="step-mark">B</span>
+              <div><h3>Decode</h3><p>Examine research, behavioral signals and market evidence to uncover patterns, relationships and opportunities.</p></div>
+            </article>
+            <article class="approach-step">
+              <span class="step-mark">C</span>
+              <div><h3>Direct</h3><p>Translate insight into strategic direction, practical priorities and actions that move the organization forward.</p></div>
+            </article>
+            <div class="approach-outcome"><span>THE OUTCOME</span><strong>Clarity you can act on.</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="industries section-pad section-ivory" id="industries">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">WHERE WE WORK</p>
+            <h2 class="display-title">Perspective across <em>industries.</em></h2>
+          </div>
+          <p class="section-lead">Research programs shaped around the language, economics and decision-making dynamics of each market.</p>
+        </div>
+        <div class="industry-list">
+          <div class="industry-item"><span>Technology &amp; Telecom</span><span>↗</span></div>
+          <div class="industry-item"><span>Healthcare &amp; Life Sciences</span><span>↗</span></div>
+          <div class="industry-item"><span>Financial Services</span><span>↗</span></div>
+          <div class="industry-item"><span>Automotive &amp; Mobility</span><span>↗</span></div>
+          <div class="industry-item"><span>Consumer &amp; Retail</span><span>↗</span></div>
+          <div class="industry-item"><span>Manufacturing &amp; Industrial</span><span>↗</span></div>
+          <div class="industry-item"><span>Energy &amp; Infrastructure</span><span>↗</span></div>
+          <div class="industry-item"><span>Professional Services</span><span>↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-us section-pad" id="why-us">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE COREFACT DIFFERENCE</p>
+            <h2 class="display-title">A research partner focused on <em>what matters.</em></h2>
+          </div>
+          <p class="section-lead">We combine disciplined research practices with clear communication and thoughtful analysis—so every engagement stays connected to the business question.</p>
+        </div>
+        <div class="why-grid">
+          <article><span class="why-icon">◎</span><h3>Research with purpose</h3><p>We begin by understanding the decision behind the question, then shape the research around the information that will be most useful.</p></article>
+          <article><span class="why-icon">◇</span><h3>Structured execution</h3><p>Clear project planning, coordinated fieldwork and careful quality checks help keep research organized from start to finish.</p></article>
+          <article><span class="why-icon">⌁</span><h3>Meaningful interpretation</h3><p>We look beyond data points to identify patterns, context and implications that support better-informed decisions.</p></article>
+          <article><span class="why-icon">↗</span><h3>Collaborative delivery</h3><p>Responsive communication and a practical working approach help keep stakeholders aligned throughout the engagement.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="certifications section-pad section-ivory" id="certifications">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">OUR COMMITMENT</p>
+            <h2 class="display-title">Standards that support <em>confidence.</em></h2>
+          </div>
+          <p class="section-lead">Our stated certifications reflect a commitment to quality management, information security and professional market research practices.</p>
+        </div>
+        <div class="certification-grid">
+          <article class="certification-card">
+            <div class="cert-seal">ISO<br><strong>9001</strong></div>
+            <div><h3>Quality Management</h3><p>A framework for consistent processes, continual improvement and a focus on meeting customer and applicable requirements.</p></div>
+          </article>
+          <article class="certification-card">
+            <div class="cert-seal">ISO<br><strong>27001</strong></div>
+            <div><h3>Information Security</h3><p>A framework for managing information security risks and protecting the confidentiality, integrity and availability of information.</p></div>
+          </article>
+          <article class="certification-card">
+            <div class="cert-seal">ISO<br><strong>20252</strong></div>
+            <div><h3>Market, Opinion &amp; Social Research</h3><p>An international standard for service requirements in market, opinion and social research, including insights and data analytics.</p></div>
+          </article>
+        </div>
+        <p class="certification-note">Certificate identifiers, certification scope, issuing body and validity details can be added alongside the certificate documents.</p>
+      </div>
+    </section>
+
+    <section class="testimonials section-pad section-dark" id="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow light-eyebrow">WORKING TOGETHER</p>
+            <h2 class="display-title light-title">The experience behind <em>the work.</em></h2>
+          </div>
+          <p class="section-lead">A preview of the kind of client feedback this section can feature once approved testimonials are available.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <span class="quote-mark">“</span>
+            <p>COREFACT RESEARCH brought structure and clarity to a complex research requirement. The communication throughout the project helped keep the work aligned with our objectives.</p>
+            <div class="testimonial-person"><strong>Client feedback preview</strong><span>Research engagement · Sample copy</span></div>
+          </article>
+          <article class="testimonial-card">
+            <span class="quote-mark">“</span>
+            <p>The team approached the assignment with care and attention to detail. The findings were organized in a way that made the information easier for our stakeholders to review.</p>
+            <div class="testimonial-person"><strong>Client feedback preview</strong><span>Data and insights project · Sample copy</span></div>
+          </article>
+          <article class="testimonial-card">
+            <span class="quote-mark">“</span>
+            <p>We appreciated the collaborative approach and regular project updates. The research process was clearly coordinated, with a strong focus on the questions we needed to address.</p>
+            <div class="testimonial-person"><strong>Client feedback preview</strong><span>Market research project · Sample copy</span></div>
+          </article>
+        </div>
+        <p class="testimonial-disclaimer">These are illustrative draft statements, not verified client quotations. Replace them with approved client feedback before publishing.</p>
+      </div>
+    </section>
+
+    <section class="insights section-pad" id="insights">
+      <div class="container">
+        <div class="section-heading insights-heading">
+          <div>
+            <p class="eyebrow">THINKING THAT MOVES BUSINESS FORWARD</p>
+            <h2 class="display-title">What the market<br>is <em>telling us.</em></h2>
+          </div>
+          <p class="section-lead">Ideas and perspectives on customers, competition, data and the forces shaping business decisions.</p>
+        </div>
+        <div class="insight-grid">
+          <article class="insight-feature">
+            <div class="insight-visual">
+              <img src="images/corefact-hero.png" alt="Abstract visual representing market intelligence">
+              <span>MARKET INTELLIGENCE</span>
+            </div>
+            <div class="insight-body">
+              <p class="eyebrow">A RESEARCH PERSPECTIVE</p>
+              <h3>The signals shaping tomorrow's business decisions.</h3>
+              <p class="insight-description">Good decisions start with the ability to separate meaningful signals from background noise.</p>
+              <a class="text-link" href="#contact">Explore a research question <span>↗</span></a>
+            </div>
+          </article>
+          <div class="insight-list">
+            <article class="insight-row"><span class="insight-category">CUSTOMER</span><div><h3>Understanding changing buyer expectations.</h3><p>Look beyond what customers say to understand what shapes their choices.</p></div><span class="insight-arrow">↗</span></article>
+            <article class="insight-row"><span class="insight-category">STRATEGY</span><div><h3>Finding whitespace before competitors do.</h3><p>Use market context to identify where unmet needs may create opportunity.</p></div><span class="insight-arrow">↗</span></article>
+            <article class="insight-row"><span class="insight-category">DATA</span><div><h3>Turning fragmented data into useful intelligence.</h3><p>Bring disconnected information together to create a more coherent view.</p></div><span class="insight-arrow">↗</span></article>
+          </div>
+        </div>
+        <p class="insights-note">More perspectives and research publications will be added here.</p>
+      </div>
+    </section>
+
+    <section class="about section-pad section-dark" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <img src="images/corefact-hero.png" alt="COREFACT RESEARCH visual identity">
+          <div class="about-stamp"><span>COREFACT</span><small>RESEARCH</small></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow light-eyebrow">ABOUT COREFACT</p>
+          <h2 class="display-title light-title">We don't just collect answers. We find the <em>meaning.</em></h2>
+          <p>COREFACT RESEARCH is built around a simple belief: research should make decision-making easier, not more complicated.</p>
+          <p>We bring together research, analysis and strategic thinking to help organizations understand the forces shaping their markets and customers.</p>
+          <div class="principles">
+            <div><strong>Research-led</strong><span>Start with the right questions and credible evidence.</span></div>
+            <div><strong>Insight-driven</strong><span>Find the meaning behind the information.</span></div>
+            <div><strong>Action-focused</strong><span>Make findings relevant to real decisions.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow light-eyebrow">LET'S START A CONVERSATION</p>
+        <h2>Have a question<br>worth <em>exploring?</em></h2>
+        <p>Tell us what you're trying to understand. Let's discuss how research and insight can help you move forward.</p>
+        <a class="button button-light" href="mailto:ujjwalthakur@corefactresearch.co.in">ujjwalthakur@corefactresearch.co.in <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand footer-brand-link" href="#home" aria-label="COREFACT RESEARCH home">
+            <img src="images/corefact-logo.png" alt="COREFACT RESEARCH" class="brand-logo">
+            <span class="brand-fallback"><strong>COREFACT</strong><small>RESEARCH</small></span>
+          </a>
+          <p>Research.<br>Intelligence.<br>Direction.</p>
+        </div>
+        <div class="footer-column"><h3>Explore</h3><a href="#solutions">Services</a><a href="#approach">Our approach</a><a href="#industries">Industries</a><a href="#why-us">Why choose us</a></div>
+        <div class="footer-column"><h3>Company</h3><a href="#about">About</a><a href="#certifications">Certifications</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></div>
+        <div class="footer-column"><h3>Connect</h3><a href="mailto:ujjwalthakur@corefactresearch.co.in">Email us ↗</a><span class="footer-location">Working across markets</span></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="currentYear">2026</span> COREFACT RESEARCH. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
     </div>
-
-
-    <main>
-
-
-        <!-- =====================================================
-             HERO
-        ====================================================== -->
-
-        <section class="hero-section">
-
-            <div class="hero-background-grid"></div>
-
-            <div class="hero-glow hero-glow-one"></div>
-            <div class="hero-glow hero-glow-two"></div>
-
-
-            <div class="container hero-container">
-
-                <div class="hero-content">
-
-                    <div class="eyebrow reveal">
-                        MARKET INTELLIGENCE · RESEARCH · STRATEGY
-                    </div>
-
-
-                    <h1 class="hero-title reveal reveal-delay-1">
-
-                        Turning
-                        <span class="hero-accent">
-                            complexity
-                        </span>
-
-                        into
-
-                        <span class="hero-outline">
-                            clarity.
-                        </span>
-
-                    </h1>
-
-
-                    <p class="hero-description reveal reveal-delay-2">
-
-                        COREFACT RESEARCH helps organizations understand
-                        markets, customers and opportunities through
-                        research-driven intelligence and strategic insight.
-
-                    </p>
-
-
-                    <div class="hero-actions reveal reveal-delay-3">
-
-                        <a
-                            href="#contact"
-                            class="button button-primary"
-                        >
-                            Start a Conversation
-                            <span>↗</span>
-                        </a>
-
-                        <a
-                            href="#solutions"
-                            class="button button-secondary"
-                        >
-                            Explore Our Solutions
-                            <span>↓</span>
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Hero visual -->
-
-                <div class="hero-visual reveal reveal-delay-2">
-
-                    <div class="hero-orbit orbit-one"></div>
-                    <div class="hero-orbit orbit-two"></div>
-                    <div class="hero-orbit orbit-three"></div>
-
-                    <div class="hero-center">
-
-                        <div class="hero-center-label">
-                            COREFACT
-                        </div>
-
-                        <div class="hero-center-line"></div>
-
-                        <div class="hero-center-text">
-                            INSIGHT
-                        </div>
-
-                    </div>
-
-
-                    <div class="floating-data-card card-one">
-
-                        <span class="data-label">
-                            MARKET
-                        </span>
-
-                        <strong>
-                            +42%
-                        </strong>
-
-                        <small>
-                            Opportunity signal
-                        </small>
-
-                    </div>
-
-
-                    <div class="floating-data-card card-two">
-
-                        <span class="data-label">
-                            INSIGHT
-                        </span>
-
-                        <strong>
-                            08
-                        </strong>
-
-                        <small>
-                            Strategic themes
-                        </small>
-
-                    </div>
-
-
-                    <div class="floating-data-card card-three">
-
-                        <span class="data-label">
-                            DECISION
-                        </span>
-
-                        <strong>
-                            360°
-                        </strong>
-
-                        <small>
-                            Intelligence view
-                        </small>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Hero bottom strip -->
-
-            <div class="hero-bottom">
-
-                <div class="container hero-bottom-inner">
-
-                    <span>
-                        RESEARCH
-                    </span>
-
-                    <i></i>
-
-                    <span>
-                        DATA
-                    </span>
-
-                    <i></i>
-
-                    <span>
-                        INTELLIGENCE
-                    </span>
-
-                    <i></i>
-
-                    <span>
-                        STRATEGY
-                    </span>
-
-                    <i></i>
-
-                    <span>
-                        ACTION
-                    </span>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             INTRODUCTION
-        ====================================================== -->
-
-        <section class="intro-section">
-
-            <div class="container">
-
-                <div class="section-label">
-                    01 — THE COREFACT APPROACH
-                </div>
-
-
-                <div class="intro-grid">
-
-                    <div>
-
-                        <h2 class="section-title">
-
-                            Better decisions
-                            begin with better
-                            <span>questions.</span>
-
-                        </h2>
-
-                    </div>
-
-
-                    <div class="intro-copy">
-
-                        <p>
-                            Businesses operate in environments that change
-                            faster than traditional research cycles can keep up.
-                            Markets shift, customers evolve and new opportunities
-                            emerge before the data is fully understood.
-                        </p>
-
-                        <p>
-                            COREFACT RESEARCH combines structured research,
-                            intelligent analysis and strategic thinking to
-                            uncover what matters — and what comes next.
-                        </p>
-
-
-                        <a
-                            href="#framework"
-                            class="text-link"
-                        >
-                            Discover our approach
-                            <span>↗</span>
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             SOLUTIONS
-        ====================================================== -->
-
-        <section
-            class="solutions-section"
-            id="solutions"
-        >
-
-            <div class="container">
-
-                <div class="section-heading-row">
-
-                    <div>
-
-                        <div class="section-label">
-                            02 — SOLUTIONS
-                        </div>
-
-                        <h2 class="section-title">
-                            Intelligence built
-                            around your
-                            <span>decisions.</span>
-                        </h2>
-
-                    </div>
-
-
-                    <p class="section-heading-description">
-
-                        From market understanding to customer intelligence,
-                        our solutions connect evidence with the decisions
-                        your organization needs to make.
-
-                    </p>
-
-                </div>
-
-
-                <div class="solutions-grid">
-
-
-                    <!-- Solution 01 -->
-
-                    <article class="solution-card">
-
-                        <div class="solution-number">
-                            01
-                        </div>
-
-                        <div class="solution-icon">
-                            ↗
-                        </div>
-
-                        <h3>
-                            Market Research
-                        </h3>
-
-                        <p>
-                            Understand market dynamics, category movements,
-                            competitive landscapes and emerging opportunities
-                            with structured primary and secondary research.
-                        </p>
-
-                        <a href="#contact">
-                            Explore solution
-                            <span>↗</span>
-                        </a>
-
-                    </article>
-
-
-                    <!-- Solution 02 -->
-
-                    <article class="solution-card">
-
-                        <div class="solution-number">
-                            02
-                        </div>
-
-                        <div class="solution-icon">
-                            ◌
-                        </div>
-
-                        <h3>
-                            Customer Intelligence
-                        </h3>
-
-                        <p>
-                            Discover what customers value, why they choose,
-                            what frustrates them and where their expectations
-                            are heading.
-                        </p>
-
-                        <a href="#contact">
-                            Explore solution
-                            <span>↗</span>
-                        </a>
-
-                    </article>
-
-
-                    <!-- Solution 03 -->
-
-                    <article class="solution-card">
-
-                        <div class="solution-number">
-                            03
-                        </div>
-
-                        <div class="solution-icon">
-                            +
-                        </div>
-
-                        <h3>
-                            Competitive Intelligence
-                        </h3>
-
-                        <p>
-                            Build a sharper understanding of competitors,
-                            positioning, market movements and strategic
-                            whitespace.
-                        </p>
-
-                        <a href="#contact">
-                            Explore solution
-                            <span>↗</span>
-                        </a>
-
-                    </article>
-
-
-                    <!-- Solution 04 -->
-
-                    <article class="solution-card">
-
-                        <div class="solution-number">
-                            04
-                        </div>
-
-                        <div class="solution-icon">
-                            ◇
-                        </div>
-
-                        <h3>
-                            Data & Analytics
-                        </h3>
-
-                        <p>
-                            Transform fragmented information into structured
-                            evidence through analysis, segmentation,
-                            visualization and decision modeling.
-                        </p>
-
-                        <a href="#contact">
-                            Explore solution
-                            <span>↗</span>
-                        </a>
-
-                    </article>
-
-
-                    <!-- Solution 05 -->
-
-                    <article class="solution-card">
-
-                        <div class="solution-number">
-                            05
-                        </div>
-
-                        <div class="solution-icon">
-                            /
-                        </div>
-
-                        <h3>
-                            Strategic Insights
-                        </h3>
-
-                        <p>
-                            Translate research findings into practical
-                            strategic implications that teams can act on
-                            with confidence.
-                        </p>
-
-                        <a href="#contact">
-                            Explore solution
-                            <span>↗</span>
-                        </a>
-
-                    </article>
-
-
-                    <!-- Solution 06 -->
-
-                    <article class="solution-card solution-card-dark">
-
-                        <div class="solution-number">
-                            06
-                        </div>
-
-                        <div class="solution-icon">
-                            →
-                        </div>
-
-                        <h3>
-                            Custom Intelligence
-                        </h3>
-
-                        <p>
-                            Have a complex question? We create tailored
-                            research programs around the exact business
-                            challenge you need to solve.
-                        </p>
-
-                        <a href="#contact">
-                            Start a project
-                            <span>↗</span>
-                        </a>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             FRAMEWORK
-        ====================================================== -->
-
-        <section
-            class="framework-section"
-            id="framework"
-        >
-
-            <div class="container">
-
-                <div class="framework-header">
-
-                    <div class="section-label">
-                        03 — OUR FRAMEWORK
-                    </div>
-
-                    <h2 class="section-title">
-                        From information
-                        to <span>direction.</span>
-                    </h2>
-
-                    <p>
-                        Our approach is designed to move beyond data collection.
-                        We connect research, interpretation and action into one
-                        continuous intelligence process.
-                    </p>
-
-                </div>
-
-
-                <div class="framework-process">
-
-
-                    <div class="framework-step active">
-
-                        <div class="framework-step-number">
-                            01
-                        </div>
-
-                        <div class="framework-step-content">
-
-                            <h3>
-                                Discover
-                            </h3>
-
-                            <p>
-                                Define the question, understand the context
-                                and identify the information required to
-                                create a meaningful answer.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="framework-connector"></div>
-
-
-                    <div class="framework-step">
-
-                        <div class="framework-step-number">
-                            02
-                        </div>
-
-                        <div class="framework-step-content">
-
-                            <h3>
-                                Decode
-                            </h3>
-
-                            <p>
-                                Analyze research, behavioral signals and
-                                market evidence to uncover patterns,
-                                relationships and opportunities.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="framework-connector"></div>
-
-
-                    <div class="framework-step">
-
-                        <div class="framework-step-number">
-                            03
-                        </div>
-
-                        <div class="framework-step-content">
-
-                            <h3>
-                                Direct
-                            </h3>
-
-                            <p>
-                                Translate insight into strategic direction,
-                                priorities and actions that move the
-                                organization forward.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="framework-statement">
-
-                    <span>
-                        THE RESULT
-                    </span>
-
-                    <strong>
-                        Clarity you can act on.
-                    </strong>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             INDUSTRIES
-        ====================================================== -->
-
-        <section
-            class="industries-section"
-            id="industries"
-        >
-
-            <div class="container">
-
-                <div class="section-heading-row">
-
-                    <div>
-
-                        <div class="section-label">
-                            04 — INDUSTRIES
-                        </div>
-
-                        <h2 class="section-title">
-                            Expertise across
-                            <span>markets.</span>
-                        </h2>
-
-                    </div>
-
-                    <p class="section-heading-description">
-
-                        Our research programs adapt to the language,
-                        economics and decision-making dynamics of each
-                        industry we work with.
-
-                    </p>
-
-                </div>
-
-
-                <div class="industries-list">
-
-
-                    <a href="#" class="industry-item">
-
-                        <span class="industry-number">
-                            01
-                        </span>
-
-                        <span class="industry-name">
-                            Technology & Telecom
-                        </span>
-
-                        <span class="industry-arrow">
-                            ↗
-                        </span>
-
-                    </a>
-
-
-                    <a href="#" class="industry-item">
-
-                        <span class="industry-number">
-                            02
-                        </span>
-
-                        <span class="industry-name">
-                            Healthcare & Life Sciences
-                        </span>
-
-                        <span class="industry-arrow">
-                            ↗
-                        </span>
-
-                    </a>
-
-
-                    <a href="#" class="industry-item">
-
-                        <span class="industry-number">
-                            03
-                        </span>
-
-                        <span class="industry-name">
-                            Financial Services
-                        </span>
-
-                        <span class="industry-arrow">
-                            ↗
-                        </span>
-
-                    </a>
-
-
-                    <a href="#" class="industry-item">
-
-                        <span class="industry-number">
-                            04
-                        </span>
-
-                        <span class="industry-name">
-                            Automotive & Mobility
-                        </span>
-
-                        <span class="industry-arrow">
-                            ↗
-                        </span>
-
-                    </a>
-
-
-                    <a href="#" class="industry-item">
-
-                        <span class="industry-number">
-                            05
-                        </span>
-
-                        <span class="industry-name">
-                            Consumer & Retail
-                        </span>
-
-                        <span class="industry-arrow">
-                            ↗
-                        </span>
-
-                    </a>
-
-
-                    <a href="#" class="industry-item">
-
-                        <span class="industry-number">
-                            06
-                        </span>
-
-                        <span class="industry-name">
-                            Manufacturing & Industrial
-                        </span>
-
-                        <span class="industry-arrow">
-                            ↗
-                        </span>
-
-                    </a>
-
-
-                    <a href="#" class="industry-item">
-
-                        <span class="industry-number">
-                            07
-                        </span>
-
-                        <span class="industry-name">
-                            Energy & Infrastructure
-                        </span>
-
-                        <span class="industry-arrow">
-                            ↗
-                        </span>
-
-                    </a>
-
-
-                    <a href="#" class="industry-item">
-
-                        <span class="industry-number">
-                            08
-                        </span>
-
-                        <span class="industry-name">
-                            Professional Services
-                        </span>
-
-                        <span class="industry-arrow">
-                            ↗
-                        </span>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             INSIGHTS
-        ====================================================== -->
-
-        <section
-            class="insights-section"
-            id="insights"
-        >
-
-            <div class="container">
-
-                <div class="section-heading-row">
-
-                    <div>
-
-                        <div class="section-label">
-                            05 — INSIGHTS
-                        </div>
-
-                        <h2 class="section-title">
-                            What the market
-                            is telling us.
-                        </h2>
-
-                    </div>
-
-                    <a
-                        href="#"
-                        class="button button-secondary"
-                    >
-                        View all insights
-                        <span>↗</span>
-                    </a>
-
-                </div>
-
-
-                <div class="insights-grid">
-
-
-                    <article class="insight-card insight-featured">
-
-                        <div class="insight-image">
-
-                            <div class="insight-image-pattern"></div>
-
-                            <span>
-                                FEATURED INSIGHT
-                            </span>
-
-                        </div>
-
-                        <div class="insight-content">
-
-                            <div class="insight-meta">
-                                MARKET INTELLIGENCE · 08 MIN READ
-                            </div>
-
-                            <h3>
-                                The signals shaping tomorrow's
-                                business decisions.
-                            </h3>
-
-                            <a href="#">
-                                Read insight
-                                <span>↗</span>
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <div class="insight-side">
-
-
-                        <article class="insight-small">
-
-                            <div class="insight-small-number">
-                                01
-                            </div>
-
-                            <div>
-
-                                <span>
-                                    CUSTOMER
-                                </span>
-
-                                <h3>
-                                    Understanding changing
-                                    buyer expectations.
-                                </h3>
-
-                                <a href="#">
-                                    Read ↗
-                                </a>
-
-                            </div>
-
-                        </article>
-
-
-                        <article class="insight-small">
-
-                            <div class="insight-small-number">
-                                02
-                            </div>
-
-                            <div>
-
-                                <span>
-                                    STRATEGY
-                                </span>
-
-                                <h3>
-                                    Finding whitespace
-                                    before competitors do.
-                                </h3>
-
-                                <a href="#">
-                                    Read ↗
-                                </a>
-
-                            </div>
-
-                        </article>
-
-
-                        <article class="insight-small">
-
-                            <div class="insight-small-number">
-                                03
-                            </div>
-
-                            <div>
-
-                                <span>
-                                    DATA
-                                </span>
-
-                                <h3>
-                                    Turning fragmented data
-                                    into useful intelligence.
-                                </h3>
-
-                                <a href="#">
-                                    Read ↗
-                                </a>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             ABOUT
-        ====================================================== -->
-
-        <section
-            class="about-section"
-            id="about"
-        >
-
-            <div class="container">
-
-                <div class="about-grid">
-
-                    <div class="about-visual">
-
-                        <div class="about-circle circle-one"></div>
-                        <div class="about-circle circle-two"></div>
-                        <div class="about-circle circle-three"></div>
-
-                        <div class="about-mark">
-                            CF
-                        </div>
-
-                    </div>
-
-
-                    <div class="about-content">
-
-                        <div class="section-label">
-                            06 — ABOUT COREFACT
-                        </div>
-
-                        <h2 class="section-title">
-                            We don't just
-                            collect answers.
-                            We find the
-                            <span>meaning.</span>
-                        </h2>
-
-                        <p>
-                            COREFACT RESEARCH is built around a simple belief:
-                            research should make decision-making easier,
-                            not more complicated.
-                        </p>
-
-                        <p>
-                            We bring together researchers, analysts and
-                            strategic thinkers to help organizations
-                            understand the forces shaping their markets
-                            and customers.
-                        </p>
-
-
-                        <div class="about-stats">
-
-                            <div>
-                                <strong>
-                                    01
-                                </strong>
-
-                                <span>
-                                    Research-led
-                                </span>
-                            </div>
-
-                            <div>
-                                <strong>
-                                    02
-                                </strong>
-
-                                <span>
-                                    Insight-driven
-                                </span>
-                            </div>
-
-                            <div>
-                                <strong>
-                                    03
-                                </strong>
-
-                                <span>
-                                    Action-focused
-                                </span>
-                            </div>
-
-                        </div>
-
-
-                        <a
-                            href="#contact"
-                            class="text-link"
-                        >
-                            Learn more about COREFACT
-                            <span>↗</span>
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =====================================================
-             CTA
-        ====================================================== -->
-
-        <section
-            class="cta-section"
-            id="contact"
-        >
-
-            <div class="cta-background"></div>
-
-            <div class="container">
-
-                <div class="cta-inner">
-
-                    <div class="section-label">
-                        07 — START A CONVERSATION
-                    </div>
-
-                    <h2>
-                        Have a question
-                        worth <span>exploring?</span>
-                    </h2>
-
-                    <p>
-                        Tell us what you're trying to understand.
-                        We'll help you find the right way forward.
-                    </p>
-
-
-                   <a
-    href="mailto:ujjwalthakur@corefactresearch.co.in"
-    class="button button-light"
->
-    ujjwalthakur@corefactresearch.co.in
-    <span>↗</span>
-</a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-    </main>
-
-
-
-    <!-- =====================================================
-         FOOTER
-    ====================================================== -->
-
-    <footer class="site-footer">
-
-        <div class="container">
-
-            <div class="footer-top">
-
-
-                <div class="footer-brand">
-
-                  <a
-    href="index.html"
-    class="logo footer-logo"
->
-
-    <span class="logo-main">
-        COREFACT
-    </span>
-
-    <span class="logo-sub">
-        RESEARCH
-    </span>
-
-</a>
-
-                    <p>
-                        Research.
-                        Intelligence.
-                        Direction.
-                    </p>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h4>
-                        Explore
-                    </h4>
-
-                    <a href="#solutions">
-                        Solutions
-                    </a>
-
-                    <a href="#framework">
-                        Framework
-                    </a>
-
-                    <a href="#industries">
-                        Industries
-                    </a>
-
-                    <a href="#insights">
-                        Insights
-                    </a>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h4>
-                        Company
-                    </h4>
-
-                    <a href="#about">
-                        About
-                    </a>
-
-                    <a href="#">
-                        Careers
-                    </a>
-
-                    <a href="#contact">
-                        Contact
-                    </a>
-
-                    <a href="#">
-                        FAQs
-                    </a>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h4>
-                        Connect
-                    </h4>
-
-                    <a href="#">
-                        LinkedIn ↗
-                    </a>
-
-                    <a href="#">
-                        Instagram ↗
-                    </a>
-
-                    <a href="mailto:ujjwalthakur@corefactresearch.co.in">
-                        Email ↗
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="footer-bottom">
-
-                <span>
-                    © 2026 COREFACT RESEARCH. All rights reserved.
-                </span>
-
-                <div>
-
-                    <a href="#">
-                        Privacy Policy
-                    </a>
-
-                    <a href="#">
-                        Terms
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </footer>
-
-
-
-    <!-- Main JavaScript -->
-
-  <script src="script.js"></script>
-
+  </footer>
 </body>
 </html>
