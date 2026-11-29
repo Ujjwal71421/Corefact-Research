@@ -66,9 +66,10 @@ header {
   min-height:78px; display:flex; align-items:center;
   justify-content:space-between; gap:25px;
 }
-.logo { font-size:23px; font-weight:700; letter-spacing:2px; color:var(--navy); }
-.logo span { color:var(--gold); }
-.logo small { display:block; font-size:9px; letter-spacing:4px; font-weight:500; }
+.brand-logo { display:flex; align-items:center; flex-shrink:0; }
+.brand-logo img { display:block; width:190px; max-width:100%; height:auto; object-fit:contain; }
+.footer-logo { background:#fff; padding:8px 12px; border-radius:3px; }
+.footer-logo img { width:205px; }
 nav { display:flex; align-items:center; gap:25px; }
 nav > a, .drop-button {
   font-size:12px; font-weight:700; color:var(--navy);
@@ -131,6 +132,29 @@ nav > a:hover, .drop-button:hover { color:var(--gold); }
   transition:.25s; height:100%;
 }
 .card:hover { transform:translateY(-5px); box-shadow:0 15px 35px #101d3210; border-color:var(--gold); }
+#services .card { overflow:hidden; }
+#services .card::before {
+  content:""; display:block; height:155px; margin:-29px -29px 22px;
+  background-position:center; background-size:cover; background-repeat:no-repeat;
+}
+#services .card:nth-child(1)::before {
+  background-image:linear-gradient(0deg,#101d3230,#101d3200),url('https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85');
+}
+#services .card:nth-child(2)::before {
+  background-image:linear-gradient(0deg,#101d3230,#101d3200),url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85');
+}
+#services .card:nth-child(3)::before {
+  background-image:linear-gradient(0deg,#101d3230,#101d3200),url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85');
+}
+#services .card:nth-child(4)::before {
+  background-image:linear-gradient(0deg,#101d3230,#101d3200),url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85');
+}
+#services .card:nth-child(5)::before {
+  background-image:linear-gradient(0deg,#101d3230,#101d3200),url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85');
+}
+#services .card:nth-child(6)::before {
+  background-image:linear-gradient(0deg,#101d3230,#101d3200),url('https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=900&q=85');
+}
 .card-icon { font-size:27px; margin-bottom:18px; }
 .card h3 { color:var(--navy); font-size:19px; margin-bottom:12px; }
 .card p { color:var(--muted); font-size:14px; }
@@ -233,7 +257,7 @@ footer a:hover { color:var(--gold); }
 
 <header>
   <div class="container nav-wrap">
-    <a class="logo" href="#home">COREFACT<span>.</span><small>RESEARCH</small></a>
+    <a class="brand-logo" href="#home" aria-label="COREFACT RESEARCH home"><img src="corefact-logo.png" alt="COREFACT RESEARCH company logo"></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
     <nav id="mainNav">
       <a href="#home">HOME</a>
@@ -646,7 +670,7 @@ footer a:hover { color:var(--gold); }
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a class="logo" href="#home" style="color:white">COREFACT<span>.</span><small>RESEARCH</small></a>
+        <a class="brand-logo footer-logo" href="#home" aria-label="COREFACT RESEARCH home"><img src="corefact-logo.png" alt="COREFACT RESEARCH company logo"></a>
         <p style="margin-top:18px;max-width:390px">Independent research, data analytics and market intelligence to support clearer business understanding and informed decisions.</p>
         <p style="margin-top:12px"><a href="tel:+919911146165">+91 99111 46165</a></p>
       </div>
