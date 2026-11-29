@@ -205,6 +205,19 @@ footer a:hover { color:var(--gold); }
   .steps { grid-template-columns:1fr; }
   .topbar .container { justify-content:center; }
 }
+
+.panel-form-wrap{background:white;border:1px solid var(--line);padding:35px;max-width:900px;margin:auto}
+.panel-fields{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel-fields label{display:block;color:var(--navy);font-size:13px;font-weight:700;margin-bottom:7px}
+.panel-fields input,.panel-fields select,.panel-fields textarea{width:100%;padding:13px;border:1px solid var(--line);background:white;color:var(--text);font:inherit}
+.panel-fields textarea{min-height:110px;resize:vertical}
+.panel-fields .full{grid-column:1/-1}
+.consent{margin:25px 0;display:grid;gap:14px}
+.consent label{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--muted)}
+.consent input{margin-top:5px}
+.form-note{color:var(--muted);font-size:12px;margin-top:15px}
+@media(max-width:620px){.panel-form-wrap{padding:20px}.panel-fields{grid-template-columns:1fr}.panel-fields .full{grid-column:auto}}
+
 </style>
 </head>
 
@@ -238,6 +251,8 @@ footer a:hover { color:var(--gold); }
           <a href="#primary">Primary Research</a>
           <a href="#secondary">Secondary Research</a>
           <a href="#online">Online Sampling</a>
+          <a href="#panel-management">Panel Management</a>
+          <a href="#panel-registration">Join Our Research Panel</a>
           <a href="#qualitative">Qualitative Research</a>
           <a href="#b2b">B2B Research</a>
         </div>
@@ -276,10 +291,10 @@ footer a:hover { color:var(--gold); }
 
 <div class="trust-strip">
   <div class="container trust-items">
-    <div><strong>Primary Research</strong><span>First-hand market understanding</span></div>
-    <div><strong>Secondary Research</strong><span>Evidence-led market intelligence</span></div>
-    <div><strong>Data Analytics</strong><span>Structured and meaningful insights</span></div>
-    <div><strong>Reporting</strong><span>Clear decision-ready outputs</span></div>
+    <div><strong>Primary Research</strong><span>CATI, CAWI, CAPI, IDI & FGD</span></div>
+    <div><strong>Secondary Research</strong><span>Industry, Competitor & Market Intelligence</span></div>
+    <div><strong>Panel Management</strong><span>Recruitment, Profiling & Respondent Engagement</span></div>
+    <div><strong>Data Analytics</strong><span>Processing, Statistical Analysis & Reporting</span></div>
   </div>
 </div>
 
@@ -355,31 +370,28 @@ footer a:hover { color:var(--gold); }
 <section class="section" id="primary">
   <div class="container">
     <div class="section-heading">
-      <div class="eyebrow">Research Execution</div>
-      <h2>Primary Research Solutions</h2>
-      <p class="section-intro">We support research programmes through structured respondent engagement and collection of first-hand market information.</p>
+      <div class="eyebrow">Research Execution & Fieldwork</div>
+      <h2>Primary Market Research</h2>
+      <p class="section-intro">COREFACT RESEARCH supports organisations in collecting first-hand market information through structured surveys, direct respondent engagement, expert interviews and qualitative research. Our approach focuses on understanding the research objective, identifying the right audience and delivering reliable research outputs.</p>
     </div>
     <div class="service-list">
-      <article class="service-box">
-        <h3>Primary Market Research</h3>
-        <p>Primary research helps organisations obtain direct information from target audiences, professionals, decision-makers and customers.</p>
-        <ul><li>Questionnaire-based research</li><li>Respondent and stakeholder interviews</li><li>Market feedback and perception studies</li><li>Research execution and quality review</li></ul>
-      </article>
-      <article class="service-box">
-        <h3>CATI – Computer-Assisted Telephone Interviewing</h3>
-        <p>Telephone-based surveys conducted using structured questionnaires and interviewer-led respondent interaction.</p>
-        <ul><li>Business and consumer interviews</li><li>Telephone survey execution</li><li>Structured response capture</li><li>Interview monitoring and validation</li></ul>
-      </article>
-      <article class="service-box">
-        <h3>CAWI – Computer-Assisted Web Interviewing</h3>
-        <p>Online questionnaire-based research designed to collect responses through web-enabled survey platforms.</p>
-        <ul><li>Online survey execution</li><li>Questionnaire flow and logic checks</li><li>Response monitoring</li><li>Data quality review</li></ul>
-      </article>
-      <article class="service-box">
-        <h3>CAPI – Computer-Assisted Personal Interviewing</h3>
-        <p>Face-to-face research supported by digital questionnaires and structured response capture.</p>
-        <ul><li>In-person respondent interaction</li><li>Digital questionnaire administration</li><li>Fieldwork coordination</li><li>Response quality checks</li></ul>
-      </article>
+      <article class="service-box"><h3>Quantitative Research</h3><p>Structured research that measures opinions, behaviours, preferences and market trends through measurable responses.</p><ul><li>B2B and consumer surveys</li><li>Customer satisfaction and experience studies</li><li>Brand awareness and perception research</li><li>Product and service evaluation</li><li>Purchase behaviour and demand studies</li><li>Questionnaire design and mapping</li></ul></article>
+      <article class="service-box"><h3>CATI – Telephone Interviews</h3><p>Interviewer-led telephone surveys using structured questionnaires and controlled response capture.</p><ul><li>B2B decision-maker interviews</li><li>Consumer and customer surveys</li><li>Professional and industry stakeholder outreach</li><li>Telephone questionnaire administration</li><li>Call outcome and disposition tracking</li><li>Interview monitoring and validation</li></ul></article>
+      <article class="service-box"><h3>CAWI – Online Interviews</h3><p>Web-based questionnaire research that collects responses through online survey platforms.</p><ul><li>Online survey execution</li><li>Questionnaire logic and skip patterns</li><li>Respondent screening and qualification</li><li>Survey testing and device compatibility checks</li><li>Response monitoring and duplicate checks</li><li>Online data collection and validation</li></ul></article>
+      <article class="service-box"><h3>CAPI – Face-to-Face Interviews</h3><p>In-person research supported by digital questionnaires and structured response capture.</p><ul><li>Face-to-face consumer interviews</li><li>Field survey coordination</li><li>Digital questionnaire administration</li><li>Respondent identification and screening</li><li>Fieldwork monitoring</li><li>Response consistency checks</li></ul></article>
+      <article class="service-box"><h3>IDI – In-Depth Interviews</h3><p>Individual discussions that explore professional experiences, opinions, motivations and decision-making processes.</p><ul><li>Industry expert interviews</li><li>Senior management and stakeholder discussions</li><li>Customer experience exploration</li><li>Interview guide development</li><li>Qualitative response documentation</li><li>Insight extraction and synthesis</li></ul></article>
+      <article class="service-box"><h3>FGD – Focus Group Discussions</h3><p>Moderated group conversations to understand shared attitudes, perceptions and reactions to products, services or market topics.</p><ul><li>Discussion guide preparation</li><li>Participant screening and coordination</li><li>Moderator-led discussions</li><li>Group feedback collection</li><li>Theme identification</li><li>Discussion summary and findings</li></ul></article>
+      <article class="service-box"><h3>B2B & Decision-Maker Research</h3><p>Research with business professionals and organisational stakeholders to understand business needs, purchasing considerations and industry perspectives.</p><ul><li>C-suite and senior management research</li><li>Procurement and functional decision-makers</li><li>Industry specialist interviews</li><li>Business needs and buying-process research</li></ul></article>
+      <article class="service-box"><h3>Customer & Consumer Research</h3><p>Research into customer expectations, satisfaction, usage patterns and experiences across products and services.</p><ul><li>Customer satisfaction studies</li><li>Consumer attitudes and preferences</li><li>Product feedback and concept testing</li><li>Customer journey and experience research</li></ul></article>
+    </div>
+    <div class="service-box" style="margin-top:24px">
+      <h3>Our Primary Research Process</h3>
+      <div class="steps">
+        <div class="step"><b>01 / DESIGN</b><h3>Define Objectives</h3><p>Agree research questions, target audience, methodology and questionnaire requirements.</p></div>
+        <div class="step"><b>02 / SOURCE</b><h3>Identify Respondents</h3><p>Apply audience definitions, screening criteria and recruitment requirements.</p></div>
+        <div class="step"><b>03 / EXECUTE</b><h3>Collect Responses</h3><p>Conduct interviews and surveys through the selected research channel.</p></div>
+        <div class="step"><b>04 / VALIDATE</b><h3>Review & Deliver</h3><p>Check response quality and prepare agreed research outputs.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -387,17 +399,84 @@ footer a:hover { color:var(--gold); }
 <section class="section soft" id="secondary">
   <div class="container">
     <div class="section-heading">
-      <div class="eyebrow">Market Understanding</div>
-      <h2>Secondary Research & Industry Intelligence</h2>
-      <p class="section-intro">We organise and interpret available information to build a structured understanding of industries, markets, companies and competitive environments.</p>
+      <div class="eyebrow">Desk Research & Market Intelligence</div>
+      <h2>Secondary Research & Industry Analysis</h2>
+      <p class="section-intro">Our secondary research capabilities help businesses understand market structures, industry developments, competitive positioning and emerging opportunities by collecting, reviewing and synthesising relevant existing information.</p>
     </div>
     <div class="card-grid">
-      <article class="card"><h3>Industry Research</h3><p>Review of industry structure, market developments, trends, challenges and growth drivers.</p></article>
-      <article class="card"><h3>Competitive Intelligence</h3><p>Research into competitor offerings, positioning, business activities and market presence.</p></article>
-      <article class="card"><h3>Company Profiling</h3><p>Structured company information, business descriptions, operational presence and relevant market activities.</p></article>
-      <article class="card"><h3>Market Landscape</h3><p>Review of market segments, value chains, participants and emerging opportunities.</p></article>
-      <article class="card"><h3>Source Review</h3><p>Collection and assessment of relevant public information and published research sources.</p></article>
-      <article class="card"><h3>Research Synthesis</h3><p>Combining findings from multiple sources into clear summaries and research narratives.</p></article>
+      <article class="card"><h3>Industry Research</h3><p>Review of industry structure, business models, market developments and factors influencing industry performance.</p><ul><li>Industry overview and landscape</li><li>Market drivers and restraints</li><li>Industry trends and developments</li><li>Regulatory and business environment</li></ul></article>
+      <article class="card"><h3>Market Sizing & Assessment</h3><p>Structured assessment of market opportunities using available evidence, relevant assumptions and defined research methodologies.</p><ul><li>Market size assessment</li><li>Segment and category analysis</li><li>Demand and supply evaluation</li><li>Market opportunity identification</li></ul></article>
+      <article class="card"><h3>Competitive Intelligence</h3><p>Evaluation of competitors, their business activities, product offerings and positioning within relevant markets.</p><ul><li>Competitor identification</li><li>Product and service comparison</li><li>Competitive positioning</li><li>Business strategy review</li></ul></article>
+      <article class="card"><h3>Company Profiling</h3><p>Structured company profiles to understand business operations, market presence and organisational activities.</p><ul><li>Company background and overview</li><li>Business segments and services</li><li>Geographic presence</li><li>Leadership and organisational information</li></ul></article>
+      <article class="card"><h3>Customer & Consumer Intelligence</h3><p>Research into customer preferences, purchasing patterns, consumer expectations and market behaviour.</p><ul><li>Customer segment analysis</li><li>Consumer behaviour research</li><li>Preference and demand trends</li><li>Customer journey understanding</li></ul></article>
+      <article class="card"><h3>Technology & Innovation Research</h3><p>Assessment of emerging technologies, innovation trends, technology adoption and industry transformation.</p><ul><li>Technology landscape mapping</li><li>Emerging solution assessment</li><li>Innovation and adoption trends</li><li>Technology provider profiling</li></ul></article>
+      <article class="card"><h3>Data Collection & Source Review</h3><p>Collection and organisation of information from relevant public, published and licensed research sources.</p><ul><li>Public company information</li><li>Industry publications and reports</li><li>Government and regulatory sources</li><li>Trade and industry associations</li></ul></article>
+      <article class="card"><h3>Market Forecasting Research</h3><p>Review of historical trends, market developments and relevant assumptions to support market outlook assessments.</p><ul><li>Historical market trend review</li><li>Growth factor analysis</li><li>Market scenario assessment</li><li>Forecast assumption documentation</li></ul></article>
+      <article class="card"><h3>Research Report Development</h3><p>Conversion of collected information into structured research documents that clearly communicate findings and implications.</p><ul><li>Research summaries</li><li>Industry and competitor reports</li><li>Company research profiles</li><li>Evidence-based findings</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="panel-management">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Respondent Network & Engagement</div>
+      <h2>Research Panel Management</h2>
+      <p class="section-intro">COREFACT RESEARCH supports structured research panel management to help connect suitable participants with relevant research opportunities. Our panel approach focuses on participant profiling, eligibility screening, engagement, data quality and responsible information management.</p>
+    </div>
+    <div class="card-grid">
+      <article class="card"><h3>Panel Recruitment</h3><p>Participant registration and recruitment based on relevant audience profiles, research interests and study requirements.</p></article>
+      <article class="card"><h3>Participant Profiling</h3><p>Organisation of participant information such as country, age group, industry, occupation and professional background.</p></article>
+      <article class="card"><h3>Screening & Qualification</h3><p>Assessment of participant eligibility against the screening criteria defined for individual research studies.</p></article>
+      <article class="card"><h3>Panel Database Management</h3><p>Structured management of participant records, registration details, preferences and profile updates.</p></article>
+      <article class="card"><h3>Panel Engagement</h3><p>Communication of relevant research opportunities and management of participant engagement preferences.</p></article>
+      <article class="card"><h3>Quality & Validation</h3><p>Review of duplicate registrations, incomplete profiles, inconsistent information and response quality indicators.</p></article>
+      <article class="card"><h3>Panel Maintenance</h3><p>Support for profile updates, contact preference management, inactive records and participant requests.</p></article>
+      <article class="card"><h3>Privacy & Consent</h3><p>Consent-based registration, transparent communication and appropriate handling of participant information.</p></article>
+      <article class="card"><h3>Research Opportunity Matching</h3><p>Identification of potentially relevant participants based on study-specific eligibility and audience requirements.</p></article>
+    </div>
+    <div style="margin-top:40px;background:var(--navy);padding:35px;color:white">
+      <div class="eyebrow">Join Our Network</div>
+      <h2 style="color:white;margin:12px 0">Become a COREFACT Research Panel Member</h2>
+      <p style="color:#d4dce5;margin-bottom:20px">Register your interest in participating in future research studies. Registration does not guarantee selection or participation in a particular study.</p>
+      <a class="btn" href="#panel-registration">Register Your Interest</a>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="panel-registration">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Participant Registration</div>
+      <h2>Join the COREFACT Research Panel</h2>
+      <p class="section-intro">Interested in sharing your opinions and professional experiences through research studies? Complete the registration form below to express your interest in joining our research panel.</p>
+    </div>
+    <div class="panel-form-wrap">
+      <form class="panel-form" action="https://formsubmit.co/ujjwalthakur@corefactresearch.co.in" method="POST">
+        <input type="hidden" name="_subject" value="New COREFACT Research Panel Registration">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="registration_type" value="Research Panel Registration">
+        <div class="panel-fields">
+          <div><label>Full Name *</label><input type="text" name="Full Name" placeholder="Enter your full name" required></div>
+          <div><label>Email Address *</label><input type="email" name="Email" placeholder="Enter your email address" required></div>
+          <div><label>Mobile Number</label><input type="tel" name="Mobile Number" placeholder="Include country code"></div>
+          <div><label>Country *</label><input type="text" name="Country" placeholder="Enter your country" required></div>
+          <div><label>Age Group *</label><select name="Age Group" required><option value="">Select age group</option><option>18–24</option><option>25–34</option><option>35–44</option><option>45–54</option><option>55–64</option><option>65 or above</option></select></div>
+          <div><label>Employment Status *</label><select name="Employment Status" required><option value="">Select employment status</option><option>Employed Full-Time</option><option>Employed Part-Time</option><option>Self-Employed</option><option>Business Owner</option><option>Student</option><option>Retired</option><option>Not Currently Employed</option><option>Other</option></select></div>
+          <div><label>Industry / Sector</label><select name="Industry"><option value="">Select industry</option><option>Healthcare & Pharmaceuticals</option><option>Information Technology</option><option>Manufacturing</option><option>Banking & Financial Services</option><option>Education</option><option>Retail & E-commerce</option><option>Telecommunications</option><option>Energy & Utilities</option><option>Professional Services</option><option>Other</option></select></div>
+          <div><label>Professional Role</label><input type="text" name="Professional Role" placeholder="Your job title or occupation"></div>
+          <div class="full"><label>Research Interests</label><select name="Research Interests"><option value="">Select your area of interest</option><option>Consumer Research</option><option>Business & B2B Research</option><option>Healthcare Research</option><option>Technology Research</option><option>Financial Services Research</option><option>Education Research</option><option>Industry & Market Research</option><option>Other Research Topics</option></select></div>
+          <div class="full"><label>Additional Information</label><textarea name="Additional Information" placeholder="Share relevant professional background or research interests"></textarea></div>
+        </div>
+        <div class="consent">
+          <label><input type="checkbox" name="Age Confirmation" value="Confirmed" required> I confirm that I am at least 18 years old.</label>
+          <label><input type="checkbox" name="Panel Consent" value="Agreed" required> I agree to be contacted by COREFACT RESEARCH regarding relevant research participation opportunities. I understand that submitting this form does not guarantee selection for a study.</label>
+          <label><input type="checkbox" name="Privacy Acknowledgement" value="Acknowledged" required> I acknowledge that my submitted information will be handled according to the applicable privacy notice.</label>
+        </div>
+        <button type="submit" class="btn">Submit Panel Registration →</button>
+        <p class="form-note">Registration is subject to profile review and study-specific eligibility. Please do not submit passwords, financial account details or sensitive personal information.</p>
+      </form>
     </div>
   </div>
 </section>
@@ -533,6 +612,7 @@ footer a:hover { color:var(--gold); }
         <h3>Connect With COREFACT</h3>
         <p>Discuss a research project, data requirement or potential collaboration with our team.</p>
         <p><strong>Email</strong><br>ujjwalthakur@corefactresearch.co.in</p>
+        <p><strong>Mobile</strong><br><a href="tel:+919911146165">+91 99111 46165</a></p>
         <p><strong>Website</strong><br>www.corefactresearch.co.in</p>
         <p><strong>Services</strong><br>Market Research • Data Analytics • Intelligence</p>
       </div>
@@ -568,6 +648,7 @@ footer a:hover { color:var(--gold); }
       <div>
         <a class="logo" href="#home" style="color:white">COREFACT<span>.</span><small>RESEARCH</small></a>
         <p style="margin-top:18px;max-width:390px">Independent research, data analytics and market intelligence to support clearer business understanding and informed decisions.</p>
+        <p style="margin-top:12px"><a href="tel:+919911146165">+91 99111 46165</a></p>
       </div>
       <div><h3>Explore</h3><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#approach">Our Approach</a><a href="#team">Leadership Team</a></div>
       <div><h3>Research</h3><a href="#primary">Primary Research</a><a href="#secondary">Secondary Research</a><a href="#online">Online Sampling</a><a href="#analytics">Analytics</a><a href="#contact">Contact</a></div>
